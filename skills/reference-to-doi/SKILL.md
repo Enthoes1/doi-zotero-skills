@@ -67,7 +67,8 @@ If input is DOCX, also produce:
 After DOI normalization, call `doi-to-zotero-word` on `*_doiized.md`:
 
 ```bash
-python3 /home/xinwen/.codex/skills/doi-to-zotero-word/scripts/doi_to_zotero_word.py \
+# Run from the doi-to-zotero-word skill directory
+python3 scripts/doi_to_zotero_word.py \
   --input-md path/to/output_prefix_doiized.md \
   --collection-name your_collection \
   --out-prefix path/to/final_prefix

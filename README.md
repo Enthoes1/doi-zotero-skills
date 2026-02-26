@@ -1,29 +1,39 @@
 # DOI + Zotero Skills for Codex
 
-This repository contains two reusable Codex skills:
+This repo provides two focused skills for DOI-driven citation workflows.
 
-- `skills/doi-to-zotero-word`
-- `skills/reference-to-doi`
+## What These Skills Do
 
-## Install
+- `reference-to-doi`
+  - Normalize mixed citation/reference formats in `.md` or `.docx`
+  - Resolve missing DOI where possible
+  - Output a DOI-annotated manuscript plus a DOI resolution report
 
-Use Codex `skill-installer`:
+- `doi-to-zotero-word`
+  - Read DOI-annotated manuscript (`.md`/`.docx`)
+  - Import resolvable records into an existing Zotero collection
+  - Output Word with editable Zotero citation fields (`*_zotero_fields.docx`)
 
-```bash
-python3 /home/xinwen/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo <owner>/<repo> \
-  --path skills/doi-to-zotero-word skills/reference-to-doi
+## Install (Recommended)
+
+Use your agent directly with this repository URL.
+
+Tell your agent:
+
+```text
+Install skills from https://github.com/Enthoes1/doi-zotero-skills:
+- skills/reference-to-doi
+- skills/doi-to-zotero-word
 ```
 
-Or install one skill only:
+The agent can use `skill-installer` automatically.
 
-```bash
-python3 /home/xinwen/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo <owner>/<repo> \
-  --path skills/doi-to-zotero-word
-```
+## Typical Usage Order
 
-## Skill Summary
+1. Run `reference-to-doi` to produce `*_doiized.md` and DOI report.
+2. Review unresolved DOI entries in the report.
+3. Run `doi-to-zotero-word` for Zotero import + final field-enabled DOCX.
 
-- `doi-to-zotero-word`: converts DOI-annotated markdown/docx into Zotero-linked Word output.
-- `reference-to-doi`: normalizes mixed citation/reference styles and resolves DOI before Zotero handoff.
+## Important Note
+
+Before running `doi-to-zotero-word`, create the target Zotero collection in Zotero Desktop first.
