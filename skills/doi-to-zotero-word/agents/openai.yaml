@@ -1,0 +1,4 @@
+interface:
+  display_name: "DOI To Zotero Word"
+  short_description: "DOI-first import to Zotero and editable Word citation fields."
+  default_prompt: "Convert a DOI-annotated markdown or docx manuscript into a Zotero-linked Word document: import resolvable DOI references into my existing Zotero collection, report unresolved references, and output a field-coded docx."

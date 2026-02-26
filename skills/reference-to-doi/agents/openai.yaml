@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference To DOI"
+  short_description: "Normalize mixed references and resolve DOI before Zotero handoff."
+  default_prompt: "Normalize my manuscript references, resolve missing DOI where possible, and produce a DOI-annotated markdown plus resolution report for downstream doi-to-zotero-word."
